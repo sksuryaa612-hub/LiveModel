@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    padding:20px;
+    overflow:hidden; 
+}
+
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.header h1{
+    font-size:40px;
+    font-weight:400;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:22px;
+    color:gray;
+}
+
+.container{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+.image-section{
+    width:50%;
+}
+
+.image-section img{
+    width:100%;
+    max-width:500px;
+    height:auto;
+    display:block;
+}
+
+.form-section{
+    width:50%;
+}
+
+.form-section input{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    border-bottom:1px solid #ccc;
+    outline:none;
+    font-size:16px;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.submit{
+    flex:1;
+    padding:12px;
+    border:none;
+    background:#0099ff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.submit:hover{
+    background:#0077cc;
+    transform:translateY(-3px);
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+.cancel{
+    flex:1;
+    padding:12px;
+    border:1px solid #999;
+    background:white;
+    border-radius:5px;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.cancel:hover{
+    background:#f2f2f2;
+    border-color:#666;
+    transform:translateY(-3px);
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+@media (max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    .container{
+        flex-direction:column;
+        width:70%;
+        gap:25px;
+    }
+
+    .image-section,
+    .form-section{
+        width:50%;
+    }
+
+    .image-section img{
+        max-width:40%;
+        margin:auto;
+    }
+
+    .header h1{
+        font-size:26px;
+    }
+
+    .header p{
+        font-size:14px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+    .form-section{
+        max-width:510px;
+        margin:auto;
+    }
+
+    .image-section img{
+        max-width:100%;
+        height:auto;
+        display:block;
+    }
+
+    .header h1{
+        font-size:22px;
+    }
+
+    .header p{
+        font-size:10px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+}
